@@ -100,19 +100,19 @@ PLOT_CONFIG = {
     },
     'tas': {
         'title': 'Air temperature trend 1970-2014 (°C yr⁻¹)',
-        'levels': np.arange(-0.2, 0.21, 0.01),
+        'levels': np.arange(-0.15, 0.16, 0.01),
         'cmap': cm.bwr,
         'sig_label': 'Dots: p < 0.05'
     },
     'tasmax': {
         'title': 'Maximum air temperature trend 1970-2014 (°C yr⁻¹)',
-        'levels': np.arange(-0.2, 0.21, 0.01),
+        'levels': np.arange(-0.15, 0.16, 0.01),
         'cmap': cm.bwr,
         'sig_label': 'Dots: p < 0.05'
     },
     'tasmin': {
         'title': 'Minimum air temperature trend 1970-2014 (°C yr⁻¹)',
-        'levels': np.arange(-0.2, 0.21, 0.01),
+        'levels': np.arange(-0.15, 0.16, 0.01),
         'cmap': cm.bwr,
         'sig_label': 'Dots: p < 0.05'
     }

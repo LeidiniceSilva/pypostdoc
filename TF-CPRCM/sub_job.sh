@@ -1,13 +1,14 @@
 #!/bin/bash
 
-#SBATCH -A ICT26_ESP
+#SBATCH --account CMPNS_ictpclim
 #SBATCH -p dcgp_usr_prod
-#SBATCH -N 4
+#SBATCH -N 1
 #SBATCH --ntasks-per-node=112
-#SBATCH -t 1-00:00:00
+#SBATCH -t 12:00:00
 #SBATCH -J Plot
 #SBATCH --mail-type=FAIL,END
 #SBATCH --mail-user=mda_silv@ictp.it
+#SBATCH --qos=qos_lowprio
 
 #__author__      = 'Leidinice Silva'
 #__email__       = 'leidinicesilva@gmail.com'
@@ -16,7 +17,8 @@
 
 {
 set -eo pipefail
-
-python3 plot_pdf_added_value_dc.py
+python3 plot_maps_study_area_pdf_new.py
+exit
+python3 plot_maps_study_area_pdf.py
 
 }

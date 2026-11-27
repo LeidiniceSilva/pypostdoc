@@ -1,0 +1,1136 @@
+
+--------------- INIT PLOT ----------------
+/leonardo/home/userexternal/mdasilva/github_projects/pypostdoc/moaap/workshop/plot_maps_moaap_mcs_frac.py:171: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20000901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20001001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20001101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20001201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20010901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20011001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20011101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20011201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20020901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20021001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20021101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20021201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20030901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20031001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20031101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20031201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20040901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20041001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20041101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20041201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20050901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20051001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20051101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20051201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20060901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20061001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20061101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20061201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20070901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20071001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20071101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20071201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20080901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20081001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20081101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20081201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090301_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090401_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090501_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090601_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090701_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090801_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20090901_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20091001_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20091101_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//ERA5/EURR-3/output/20091201_ERA5_reanalisys_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20000601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20000701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20000801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20000901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20001001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20001101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20001201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20010901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20011001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20011101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20011201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20020901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20021001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20021101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20021201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20030901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20031001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20031101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20031201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20040901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20041001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20041101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20041201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20050901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20051001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20051101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20051201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20060901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20061001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20061101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20061201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20070901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20071001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20071101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20071201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20080901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20081001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20081101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20081201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090301_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090401_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090501_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090601_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090701_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090801_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20090901_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20091001_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20091101_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//GPM/EURR-3/output/20091201_GPM_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20000901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20001001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20001101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20001201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20010901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20011001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20011101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20011201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20020901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20021001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20021101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20021201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20030901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20031001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20031101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20031201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20040901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20041001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20041101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20041201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20050901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20051001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20051101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20051201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20060901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20061001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20061101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20061201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20070901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20071001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20071101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20071201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20080901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20081001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20081101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20081201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20090901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20091001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20091101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/evaluation/ERA5/output/20091201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20000901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20001001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20001101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20001201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20010901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20011001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20011101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20011201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20020901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20021001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20021101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20021201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20030901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20031001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20031101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20031201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20040901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20041001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20041101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20041201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20050901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20051001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20051101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20051201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20060901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20061001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20061101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20061201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20070901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20071001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20071101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20071201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20080901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20081001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20081101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20081201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20090901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20091001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20091101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//CPMs/CNRM/ALPX-3/historical/CNRM-ESM2-1/output/20091201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20000901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20001001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20001101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20001201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20010901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20011001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20011101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20011201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20020901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20021001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20021101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20021201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20030901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20031001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20031101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20031201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20040901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20041001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20041101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20041201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20050901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20051001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20051101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20051201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20060901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20061001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20061101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20061201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20070901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20071001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20071101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20071201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20080901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20081001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20081101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20081201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20090901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20091001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20091101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/evaluation/ERA5/output/20091201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20000901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20001001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20001101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20001201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20010901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20011001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20011101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20011201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20020901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20021001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20021101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20021201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20030901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20031001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20031101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20031201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20040901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20041001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20041101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20041201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20050901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20051001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20051101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20051201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20060901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20061001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20061101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20061201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20070901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20071001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20071101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20071201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20080901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20081001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20081101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20081201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090301_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090401_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090501_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090601_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090701_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090801_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20090901_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20091001_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20091101_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1/output/20091201_CNRM-ESM2-1_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20000901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20001001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20001101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20001201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20010901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20011001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20011101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20011201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20020901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20021001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20021101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20021201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20030901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20031001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20031101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20031201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20040901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20041001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20041101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20041201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20050901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20051001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20051101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20051201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20060901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20061001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20061101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20061201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20070901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20071001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20071101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20071201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20080901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20081001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20081101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20081201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090301_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090401_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090501_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090601_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090701_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090801_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20090901_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20091001_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20091101_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/evaluation/ERA5/output/20091201_ERA5_evaluation_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20000901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20001001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20001101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20001201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20010901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20011001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20011101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20011201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20020901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20021001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20021101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20021201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20030901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20031001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20031101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20031201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20040901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20041001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20041101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20041201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20050901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20051001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20051101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20051201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20060901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20061001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20061101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20061201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20070901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20071001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20071101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20071201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20080901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20081001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20081101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20081201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090301_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090401_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090501_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090601_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090701_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090801_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20090901_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20091001_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20091101_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset//RCMs/ICTP/EUR-12/historical/ECEarth/output/20091201_EC-Earth3-Veg_historical_ObjectMasks__dt-1h_MOAAP-masks.nc
+<xarray.DataArray (yc: 126, xc: 255)> Size: 129kB
+array([[0.01359725, 0.00772778, 0.00527853, ..., 0.25153163, 0.32810256,
+        0.3580272 ],
+       [0.01080048, 0.00670272, 0.0044034 , ..., 0.2894198 , 0.34921333,
+        0.3836044 ],
+       [0.01301735, 0.00915934, 0.00692463, ..., 0.31589314, 0.3978769 ,
+        0.4339387 ],
+       ...,
+       [0.1104269 , 0.15582849, 0.18231764, ..., 0.        , 0.        ,
+        0.        ],
+       [0.17032711, 0.2390979 , 0.2896603 , ..., 0.        , 0.        ,
+        0.        ],
+       [0.2776305 , 0.373101  , 0.39111263, ..., 0.        , 0.        ,
+        0.        ]], shape=(126, 255), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 129kB 64.75 64.75 64.75 64.75 ... 33.5 33.5 33.5
+    lon      (yc, xc) float32 129kB -25.25 -25.0 -24.75 ... 37.75 38.0 38.25
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 89, xc: 233)> Size: 83kB
+array([[ 8.604206 ,  8.238835 ,  8.124206 , ...,  2.9609952,  2.234097 ,
+         2.1748118],
+       [ 9.489807 ,  9.43748  ,  9.330291 , ...,  4.0555215,  2.6587398,
+         2.1060555],
+       [10.651278 , 10.793313 , 10.760004 , ...,  4.508704 ,  3.6400816,
+         2.4716527],
+       ...,
+       [ 1.848285 ,  2.0207632,  2.1466901, ...,  1.7101126,  1.673923 ,
+         1.491828 ],
+       [ 1.8476449,  1.861869 ,  2.0268624, ...,  1.6503489,  1.587131 ,
+         1.4845544],
+       [ 1.7321153,  1.8599877,  1.8069336, ...,  1.4672068,  1.4101831,
+         1.275247 ]], shape=(89, 233), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 83kB 36.0 36.0 36.0 36.0 ... 58.0 58.0 58.0 58.0
+    lon      (yc, xc) float32 83kB -22.0 -21.75 -21.5 -21.25 ... 35.5 35.75 36.0
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 667, xc: 847)> Size: 2MB
+array([[5.7799441e-01, 1.8874500e+00, 4.0904336e+00, ..., 2.7131659e-03,
+        3.2067688e-03, 6.6267401e-03],
+       [7.9352546e-01, 2.0671439e+00, 3.9554584e+00, ..., 5.5532241e-03,
+        7.5324299e-03, 1.1083093e-02],
+       [9.9957216e-01, 2.0712903e+00, 3.3564155e+00, ..., 1.1796635e-02,
+        1.5395605e-02, 1.8533576e-02],
+       ...,
+       [1.4966407e-01, 1.4227524e-01, 1.3531263e-01, ..., 9.4213241e-01,
+        1.0165662e+00, 9.9119365e-01],
+       [1.4535232e-01, 1.3736612e-01, 1.2932815e-01, ..., 9.6817368e-01,
+        1.0307258e+00, 1.1224885e+00],
+       [1.3914648e-01, 1.3146684e-01, 1.2416140e-01, ..., 1.0052258e+00,
+        1.0736767e+00, 1.1353130e+00]], shape=(667, 847), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 2MB 38.02 38.02 38.03 38.03 ... 52.74 52.73 52.73
+    lon      (yc, xc) float32 2MB -7.2 -7.172 -7.144 -7.116 ... 20.43 20.46 20.5
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 667, xc: 847)> Size: 2MB
+array([[0.02819089, 0.03279022, 0.04884877, ..., 2.5829637 , 2.356487  ,
+        2.2395067 ],
+       [0.02120518, 0.02420859, 0.03638369, ..., 2.959401  , 2.7358088 ,
+        2.5928442 ],
+       [0.01642361, 0.01661839, 0.03838894, ..., 3.0423512 , 2.8913808 ,
+        2.8212745 ],
+       ...,
+       [3.6615794 , 3.805378  , 3.8289108 , ..., 3.428114  , 3.6521628 ,
+        3.7625353 ],
+       [3.7843657 , 3.8777854 , 3.7828531 , ..., 3.4320683 , 3.686956  ,
+        3.7650223 ],
+       [3.925256  , 3.9534166 , 3.8577497 , ..., 3.4233916 , 3.6029723 ,
+        3.649032  ]], shape=(667, 847), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 2MB 38.02 38.02 38.03 38.03 ... 52.74 52.73 52.73
+    lon      (yc, xc) float32 2MB -7.2 -7.172 -7.144 -7.116 ... 20.43 20.46 20.5
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 453, xc: 453)> Size: 821kB
+array([[0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       ...,
+       [0.        , 0.        , 0.        , ..., 0.62800807, 0.7738523 ,
+        0.81791097],
+       [0.        , 0.        , 0.        , ..., 0.59153616, 0.68803054,
+        0.716726  ],
+       [0.        , 0.        , 0.        , ..., 0.5337869 , 0.5870352 ,
+        0.5772162 ]], shape=(453, 453), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 821kB 20.98 21.01 21.04 ... 63.81 63.73 63.65
+    lon      (yc, xc) float32 821kB -14.31 -14.21 -14.11 ... 72.23 72.4 72.56
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 453, xc: 453)> Size: 821kB
+array([[0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       ...,
+       [0.        , 0.        , 0.        , ..., 0.62800807, 0.7738523 ,
+        0.81791097],
+       [0.        , 0.        , 0.        , ..., 0.59153616, 0.68803054,
+        0.716726  ],
+       [0.        , 0.        , 0.        , ..., 0.5337869 , 0.5870352 ,
+        0.5772162 ]], shape=(453, 453), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 821kB 20.98 21.01 21.04 ... 63.81 63.73 63.65
+    lon      (yc, xc) float32 821kB -14.31 -14.21 -14.11 ... 72.23 72.4 72.56
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 412, xc: 424)> Size: 699kB
+array([[0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       ...,
+       [4.1614    , 4.518549  , 4.3694105 , ..., 0.15705161, 0.11022989,
+        0.08319288],
+       [4.1605177 , 4.4985895 , 4.3401284 , ..., 0.13975935, 0.09267241,
+        0.08254044],
+       [3.7246494 , 3.9310682 , 3.8262882 , ..., 0.10789376, 0.07569614,
+        0.06979612]], shape=(412, 424), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 699kB 20.24 20.28 20.32 ... 65.66 65.61 65.55
+    lon      (yc, xc) float32 699kB -9.74 -9.643 -9.545 ... 61.18 61.39 61.59
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+<xarray.DataArray (yc: 412, xc: 424)> Size: 699kB
+array([[0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , ..., 0.        , 0.        ,
+        0.        ],
+       ...,
+       [4.1614    , 4.518549  , 4.3694105 , ..., 0.15705161, 0.11022989,
+        0.08319288],
+       [4.1605177 , 4.4985895 , 4.3401284 , ..., 0.13975935, 0.09267241,
+        0.08254044],
+       [3.7246494 , 3.9310682 , 3.8262882 , ..., 0.10789376, 0.07569614,
+        0.06979612]], shape=(412, 424), dtype=float32)
+Coordinates:
+    lat      (yc, xc) float32 699kB 20.24 20.28 20.32 ... 65.66 65.61 65.55
+    lon      (yc, xc) float32 699kB -9.74 -9.643 -9.545 ... 61.18 61.39 61.59
+Dimensions without coordinates: yc, xc
+Attributes:
+    longname:  precipitation
+    unit:      mm/1h
+
+--------------- THE END PLOT ----------------

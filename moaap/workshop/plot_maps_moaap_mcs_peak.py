@@ -98,7 +98,7 @@ print ()
 print (mcs_gpm)
 
 # Plot figure
-fig = plt.figure(figsize=(12, 5))
+fig = plt.figure(figsize=(10, 12))
 font_size = 10
 
 colors = ["#6a3d9a","#1f78b4","#33a02c","#b2df8a","#ffff99","#fdbf6f","#ff7f00","#e31a1c","#fb9a99","#b15928","#a6cee3","#cab2d6"] 
@@ -107,49 +107,49 @@ cmap = ListedColormap(colors)
 norm = BoundaryNorm(mcs_levels, cmap.N)
 
 # ERA5
-ax1 = fig.add_subplot(2, 4, 1, projection=ccrs.PlateCarree())
+ax1 = fig.add_subplot(4, 2, 1, projection=ccrs.PlateCarree())
 cf = ax1.contourf(lon_era5, lat_era5, mcs_era5, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(a) ERA5', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax1, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # GPM
-ax2 = fig.add_subplot(2, 4, 2, projection=ccrs.PlateCarree())
+ax2 = fig.add_subplot(4, 2, 2, projection=ccrs.PlateCarree())
 cf = ax2.contourf(lon_gpm, lat_gpm, mcs_gpm, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(b) GPM', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax2, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # CNRM ALPX-3 eval
-ax3 = fig.add_subplot(2, 4, 3, projection=ccrs.PlateCarree())
+ax3 = fig.add_subplot(4, 2, 3, projection=ccrs.PlateCarree())
 cf = ax3.contourf(lon_cnrm_cpm_eval, lat_cnrm_cpm_eval, mcs_cnrm_cpm_eval, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(c) CNRM ALPX-3 Eval', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax3, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # CNRM ALPX-3 hist
-ax4 = fig.add_subplot(2, 4, 4, projection=ccrs.PlateCarree())
+ax4 = fig.add_subplot(4, 2, 4, projection=ccrs.PlateCarree())
 cf = ax4.contourf(lon_cnrm_cpm_hist, lat_cnrm_cpm_hist, mcs_cnrm_cpm_hist, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(d) CNRM ALPX-3 Hist', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax4, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # CNRM EUR-12 eval
-ax5 = fig.add_subplot(2, 4, 5, projection=ccrs.PlateCarree())
+ax5 = fig.add_subplot(4, 2, 5, projection=ccrs.PlateCarree())
 cf = ax5.contourf(lon_cnrm_rcm_eval, lat_cnrm_rcm_eval, mcs_cnrm_rcm_eval, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(e) CNRM EUR-12 Eval', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax5, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # CNRM EUR-12 hist
-ax6 = fig.add_subplot(2, 4, 6, projection=ccrs.PlateCarree())
+ax6 = fig.add_subplot(4, 2, 6, projection=ccrs.PlateCarree())
 cf = ax6.contourf(lon_cnrm_rcm_hist, lat_cnrm_rcm_hist, mcs_cnrm_rcm_hist, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(f) CNRM EUR-12 Hist', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax6, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # ICTP EUR-12 eval
-ax7 = fig.add_subplot(2, 4, 7, projection=ccrs.PlateCarree())
+ax7 = fig.add_subplot(4, 2, 7, projection=ccrs.PlateCarree())
 cf = ax7.contourf(lon_ictp_rcm_eval, lat_ictp_rcm_eval, mcs_ictp_rcm_eval, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(e) ICTP EUR-12 Eval', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax7, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)
 
 # ICTP EUR-12 hist
-ax8 = fig.add_subplot(2, 4, 8, projection=ccrs.PlateCarree())
+ax8 = fig.add_subplot(4, 2, 8, projection=ccrs.PlateCarree())
 cf = ax8.contourf(lon_ictp_rcm_hist, lat_ictp_rcm_hist, mcs_ictp_rcm_hist, levels=mcs_levels, cmap=cmap, norm=norm, transform=ccrs.PlateCarree())
 plt.title('(f) ICTP EUR-12 Hist', loc='left', fontsize=font_size, fontweight='bold')
 configure_subplot(ax8, lon_cnrm_cpm_eval, lat_cnrm_cpm_eval)

@@ -123,10 +123,10 @@ csam3_pdf_d, csam3_pdf_h = compute_pdfs(dict_var[var][0], 'CSAM-3', 'ERA5_evalua
 
 # Datasets to plot: (label, color, daily pdf, hourly pdf)
 plot_list = [
-    ('Reanalysis (25 km)',           'blue',   era5_pdf_d,  era5_pdf_h),
+    ('Reanalysis (25 km)',           '#0072BE',   era5_pdf_d,  era5_pdf_h),
     ('Satellite estimation (10 km)', 'black',  imerg_pdf_d, imerg_pdf_h),
-    ('RCM (12 km)',  'red',    sam12_pdf_d, sam12_pdf_h),
-    ('CPRCM (3 km)', 'green',  csam3_pdf_d, csam3_pdf_h),
+    ('RCM (12 km)',  '#E69F00',    sam12_pdf_d, sam12_pdf_h),
+    ('CPRCM (3 km)', '#CC79A7',  csam3_pdf_d, csam3_pdf_h),
 ]
 
 # Plot figure
@@ -152,7 +152,7 @@ ax_in.tick_params(labelsize=font_size-2)
 ax_in.grid(linestyle='--')
 
 # Path out to save figure
-path_out = '/leonardo/home/userexternal/mdasilva/leonardo_work/TRACK-CYCLONE/CPRCM-TF/figs'
+path_out = '/leonardo/home/userexternal/mdasilva/leonardo_work/TF-CPRCM/figs'
 name_out = 'pyplt_test_graph_pdf_{0}_box_GPM_ERA5_RegCM5_{1}.png'.format(var, dt)
 plt.savefig(os.path.join(path_out, name_out), dpi=400, bbox_inches='tight')
 exit()

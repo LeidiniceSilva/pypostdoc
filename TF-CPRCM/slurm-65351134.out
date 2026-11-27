@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/leonardo/home/userexternal/mdasilva/github_projects/pypostdoc/TF-CPRCM/plot_maps_study_area_pdf.py", line 145, in <module>
+    imerg_pdf_h = compute_pdf(dict_var[var][0], 'CSAM-3', 'GPM_IMERG')
+  File "/leonardo/home/userexternal/mdasilva/github_projects/pypostdoc/TF-CPRCM/plot_maps_study_area_pdf.py", line 95, in compute_pdf
+    data = netCDF4.Dataset(arq)
+  File "src/netCDF4/_netCDF4.pyx", line 2527, in netCDF4._netCDF4.Dataset.__init__
+  File "src/netCDF4/_netCDF4.pyx", line 2164, in netCDF4._netCDF4._ensure_nc_success
+FileNotFoundError: [Errno 2] No such file or directory: '/leonardo/home/userexternal/mdasilva/leonardo_work/TRACK-CYCLONE/CPRCM-TF/data/Dataset/pr_CSAM-3_GPM_IMERG_mmhr_2000-2009_mask.nc'
