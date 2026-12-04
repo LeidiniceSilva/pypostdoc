@@ -1,2 +1,0 @@
-/leonardo/home/userexternal/mdasilva/github_projects/pypostdoc/TF-CPRCM/test.py:351: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
-  plt.show()

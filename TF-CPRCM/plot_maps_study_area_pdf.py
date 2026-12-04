@@ -1,4 +1,3 @@
-
 # -*- coding: utf-8 -*-
 
 __author__      = "Leidinice Silva"
@@ -13,6 +12,7 @@ import numpy as np
 import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 import matplotlib.pyplot as plt
+import matplotlib.patches as mpatches
 
 # Specify directories
 dirnc = '/leonardo/home/userexternal/mdasilva/leonardo_work/CORDEX5/ERA5/icbc'
@@ -164,35 +164,37 @@ else:
         mode='r'
     )
 
-lat  = RCMf.variables['xlat'][:, :]
-lon  = RCMf.variables['xlon'][:, :]
+lat = RCMf.variables['xlat'][:, :]
+lon = RCMf.variables['xlon'][:, :]
 topo = RCMf.variables['topo'][:, :]
-
-lonc = RCMf.longitude_of_projection_origin
-latc = RCMf.latitude_of_projection_origin
 
 RCMf.close()
 
 # Creating mask of the border
-topo = topo[30:-30, 30:-30]
 x_mod = lon[30:-30, 30:-30]
 y_mod = lat[30:-30, 30:-30]
+topo  = topo[30:-30, 30:-30]
 
-border_mask = np.full(topo.shape, np.nan)
+# Mask ocean (topo <= 0) so the stock_img ocean shows underneath
+topo = np.ma.masked_less_equal(topo, 0)
+
+border_mask = np.full(x_mod.shape, np.nan)
 border_mask[:29, :] = 1
 border_mask[-29:, :] = 1
 border_mask[:, :29] = 1
 border_mask[:, -29:] = 1
 
-lon_bounds = [-85, -30]
-lat_bounds = [-60, 20]
+# Map extent (zoomed around the study region instead of whole South America)
+lon_bounds = [-80, -35]
+lat_bounds = [-40, -10]
+
+# Aspect ratio of the map (height / width) -> applied to the PDF panel too
+map_aspect = (lat_bounds[1] - lat_bounds[0]) / (lon_bounds[1] - lon_bounds[0])
 
 # Plot figure (1 row, 2 columns)
-fig, (ax1, ax2) = plt.subplots(
-    1, 2,
-    figsize=(15, 7),
-    subplot_kw={'projection': ccrs.PlateCarree()}
-)
+fig = plt.figure(figsize=(14, 6))
+ax1 = fig.add_subplot(1, 2, 1, projection=ccrs.PlateCarree())
+ax2 = fig.add_subplot(1, 2, 2)
 
 font_size = 10
 
@@ -200,6 +202,15 @@ font_size = 10
 # (a) Study area
 # ---------------------------------------------------------
 
+ax1.set_extent(
+    [lon_bounds[0], lon_bounds[1],
+     lat_bounds[0], lat_bounds[1]],
+    crs=ccrs.PlateCarree()
+)
+
+ax1.stock_img()
+
+# Topography on top of the stock image
 im = ax1.contourf(
     x_mod, y_mod, topo,
     np.arange(0, 3050, 50),
@@ -215,50 +226,34 @@ ax1.contourf(
     transform=ccrs.PlateCarree()
 )
 
+
 ax1.text(
-    -36, 11, u'\u25B2 \nN',
+    -38, -38, u'\u25B2 \nN',
     color='black',
     fontsize=font_size,
     fontweight='bold',
     transform=ccrs.PlateCarree()
 )
 
-ax1.plot(-47.9000, -16.0000, 'o', ms=4,
-         markeredgewidth=0.75, color='white', mec='black',
-         transform=ccrs.PlateCarree())  # Brasilia
+cities = [
+    (-47.9000, -16.0000),  # Brasilia
+    (-56.1674, -34.8335),  # Montevideo
+    (-57.5759, -25.2637),  # Asuncion
+    (-58.4004, -34.6051),  # Buenos Aires
+    (-68.1193, -16.4897),  # La Paz
+    (-70.6693, -33.4489),  # Santiago
+]
 
-ax1.plot(-56.1674, -34.8335, 'o', ms=4,
-         markeredgewidth=0.75, color='white', mec='black',
-         transform=ccrs.PlateCarree())  # Montevideo
-
-ax1.plot(-57.5759, -25.2637, 'o', ms=4,
-         markeredgewidth=0.75, color='white', mec='black',
-         transform=ccrs.PlateCarree())  # Asuncion
-
-ax1.plot(-58.4004, -34.6051, 'o', ms=4,
-         markeredgewidth=0.75, color='white', mec='black',
-         transform=ccrs.PlateCarree())  # Buenos Aires
-
-ax1.plot(-68.1193, -16.4897, 'o', ms=4,
-         markeredgewidth=0.75, color='white', mec='black',
-         transform=ccrs.PlateCarree())  # La Paz
-
-ax1.plot(-70.6693, -33.4489, 'o', ms=4,
-         markeredgewidth=0.75, color='white', mec='black',
-         transform=ccrs.PlateCarree())  # Santiago
-
-# Add features
-ax1.set_extent(
-    [lon_bounds[0], lon_bounds[1],
-     lat_bounds[0], lat_bounds[1]],
-    crs=ccrs.PlateCarree()
-)
+for clon, clat in cities:
+    ax1.plot(clon, clat, 'o', ms=5,
+             markeredgewidth=0.75, color='white', mec='black',
+             transform=ccrs.PlateCarree())
 
 ax1.coastlines()
 ax1.add_feature(cfeature.BORDERS, linestyle=':')
 
 # Add gridlines with labels
-gridlines = ax1.gridlines(draw_labels=True)
+gridlines = ax1.gridlines(draw_labels=True, linestyle='--')
 gridlines.right_labels = False
 gridlines.bottom_labels = True
 gridlines.left_labels = True
@@ -266,35 +261,23 @@ gridlines.top_labels = False
 gridlines.xlabel_style = {'size': font_size}
 gridlines.ylabel_style = {'size': font_size}
 
-# Topography colorbar
-cbar = fig.colorbar(
-    im,
-    ax=ax1,
-    orientation='vertical',
-    fraction=0.035,
-    pad=0.04,
-    aspect=25
-)
+ax1.set_title('(a)', loc='left', fontsize=font_size,
+              fontweight='bold')
 
+# Topography colorbar on an inset axis (does not shrink the map,
+# so both panels keep the same size)
+cax = ax1.inset_axes([1.03, 0.0, 0.035, 1.0])
+cbar = fig.colorbar(im, cax=cax, orientation='vertical')
+cbar.ax.tick_params(labelsize=font_size)
 cbar.set_label(
     'Topography (meters)',
     fontsize=font_size,
     fontweight='bold'
 )
 
-ax1.set_title('(a)', loc='left', fontsize=font_size+2,
-              fontweight='bold')
-
 # ---------------------------------------------------------
 # (b) Hourly precipitation PDF
 # ---------------------------------------------------------
-
-# Create a regular Cartesian axis for PDF
-# Replace the second GeoAxes with a normal Matplotlib axis
-pos = ax2.get_position()
-fig.delaxes(ax2)
-
-ax2 = fig.add_axes(pos)
 
 for label, color, pdf_h in plot_list:
 
@@ -311,6 +294,9 @@ for label, color, pdf_h in plot_list:
 
 ax2.set_yscale('log')
 
+# Same box shape as the map -> both panels have the same size
+ax2.set_box_aspect(map_aspect)
+
 ax2.set_ylabel(
     'Frequency (Log)',
     fontsize=font_size,
@@ -325,28 +311,28 @@ ax2.set_xlabel(
 
 ax2.grid(linestyle='--')
 ax2.legend(
-    loc=3,
+    loc=9,
     ncol=1,
     fontsize=font_size-2,
     shadow=True
 )
 
-ax2.set_title('(b)', loc='left', fontsize=font_size+2,
+ax2.set_title('(b)', loc='left', fontsize=font_size,
               fontweight='bold')
 
 # Adjust figure
 fig.subplots_adjust(
     left=0.06,
     right=0.96,
-    bottom=0.12,
+    bottom=0.10,
     top=0.95,
-    wspace=0.25
+    wspace=0.35
 )
 
 # Path out to save figure
 path_out = '/leonardo/home/userexternal/mdasilva/leonardo_work/TF-CPRCM/figs'
 
-name_out = 'pyplt_maps_study_area_hourly_pdf_{0}_{1}.png'.format(
+name_out = 'pyplt_maps_study_area_hourly_pdf_{0}_{1}_v1.png'.format(
     var, dt
 )
 
@@ -357,4 +343,3 @@ plt.savefig(
 )
 
 plt.show()
-

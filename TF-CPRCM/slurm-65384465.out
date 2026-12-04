@@ -1,6 +1,0 @@
-/leonardo/pub/userexternal/ggiulian/intel/lib/python3.13/site-packages/cartopy/mpl/feature_artist.py:142: UserWarning: facecolor will have no effect as it has been defined as "never".
-  warnings.warn('facecolor will have no effect as it has been '
-Ignoring fixed y limits to fulfill fixed data aspect with adjustable data limits.
-/leonardo/home/userexternal/mdasilva/github_projects/pypostdoc/TF-CPRCM/plot_maps_study_area_pdf_new.py:409: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
-  plt.show()
-Saved PDF data to: /leonardo/home/userexternal/mdasilva/leonardo_work/TF-CPRCM/figs/hourly_pdf_values_pr_2000-2009_lon-60to-40_lat-30to-20.npz

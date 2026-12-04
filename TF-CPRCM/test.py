@@ -175,9 +175,6 @@ x_mod = lon[30:-30, 30:-30]
 y_mod = lat[30:-30, 30:-30]
 topo  = topo[30:-30, 30:-30]
 
-# Mask ocean (topo <= 0) so the stock_img ocean shows underneath
-topo = np.ma.masked_less_equal(topo, 0)
-
 border_mask = np.full(x_mod.shape, np.nan)
 border_mask[:29, :] = 1
 border_mask[-29:, :] = 1
@@ -210,12 +207,12 @@ ax1.set_extent(
 
 ax1.stock_img()
 
-# Topography on top of the stock image
+# Topography (including ocean values <= 0 in dark blue from colormap)
 im = ax1.contourf(
     x_mod, y_mod, topo,
     np.arange(0, 3050, 50),
     cmap=plt.cm.terrain,
-    extend='max',
+    extend='both',
     transform=ccrs.PlateCarree()
 )
 
@@ -225,7 +222,6 @@ ax1.contourf(
     cmap='gray',
     transform=ccrs.PlateCarree()
 )
-
 
 ax1.text(
     -38, -38, u'\u25B2 \nN',
@@ -279,6 +275,8 @@ cbar.set_label(
 # (b) Hourly precipitation PDF
 # ---------------------------------------------------------
 
+ax2.set_facecolor('lightgray')
+
 for label, color, pdf_h in plot_list:
 
     ax2.plot(
@@ -293,6 +291,7 @@ for label, color, pdf_h in plot_list:
     )
 
 ax2.set_yscale('log')
+ax2.set_xlim(0, 175)
 
 # Same box shape as the map -> both panels have the same size
 ax2.set_box_aspect(map_aspect)
