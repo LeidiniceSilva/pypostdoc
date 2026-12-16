@@ -96,6 +96,12 @@ for dom in domain_order:
             alpha=0.9, 
             transform=ccrs.PlateCarree()
         )
+        
+# Dashed black lines at 20°N and 20°S
+for lat_line in [20, -20]:
+    ax.plot([-180, 180], [lat_line, lat_line],
+            color='black', linestyle='--', linewidth=1.0,
+            transform=ccrs.PlateCarree(), zorder=10)
 
 # North Arrow
 plt.text(140, -80, u'\u25B2 \nN', color='black', fontsize=font_size + 2, fontweight='bold', transform=ccrs.PlateCarree())
